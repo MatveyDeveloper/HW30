@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Square</title>
+<style>
+body{
+  margin:0;
+}
+
+.scene{
+  width:400px;
+  height:400px;
+  position:relative;
+  margin:calc(50vh - 200px) auto;
+}
+
+.box{
+  width:100px;
+  height:100px;
+  position:absolute;
+  top:0;
+  left:0;
+  background:red;
+  animation: move 8s linear infinite;
+}
+
+@keyframes move{
+  0%{
+    transform: translate(0,0);
+    background:red;
+  }
+  25%{
+    transform: translate(300px,0);
+    background:orange;
+  }
+  50%{
+    transform: translate(300px,300px);
+    background:yellow;
+  }
+  75%{
+    transform: translate(0,300px);
+    background:deepskyblue;
+  }
+  100%{
+    transform: translate(0,0);
+    background:red;
+  }
+}
+</style>
+</head>
+<body>
+  <div class="scene">
+    <div class="box"></div>
+  </div>
+</body>
+</html>
